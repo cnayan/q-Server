@@ -13,7 +13,7 @@
     "body-parser": "^2.3.0",
     "express": "^5.2.0",
     "msnodesqlv8": "^5.1.1",
-    "mssql": "^11.0.1",
+    "mssql": "^12.8.4",
     "util": "^0.12.5"
   },
   "repository": {
